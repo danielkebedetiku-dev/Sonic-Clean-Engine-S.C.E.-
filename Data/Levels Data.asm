@@ -9,7 +9,11 @@ LevelLoadPointer:
 		include "Levels/DEZ/Pointers/DEZ2 - Pointers.asm"
 		include "Levels/DEZ/Pointers/DEZ3 - Pointers.asm"
 		include "Levels/DEZ/Pointers/DEZ4 - Pointers.asm"
-
+                 ; GHZ
+		include "Levels/GHZ/Pointers/GHZ1 - Pointers.asm"
+		include "Levels/GHZ/Pointers/GHZ2 - Pointers.asm"
+		include "Levels/GHZ/Pointers/GHZ3 - Pointers.asm"
+		include "Levels/GHZ/Pointers/GHZ3 - Pointers.asm"
 		zonewarning LevelLoadPointer,((Level_data_addr_RAM_end-Level_data_addr_RAM)*4)
 
 ; ===========================================================================
