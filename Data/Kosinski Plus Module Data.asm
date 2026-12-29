@@ -77,3 +77,5 @@
 ;		Attribute	| Filename	| Folder
 
 		incfile.ba	ArtKosPlusM_Spikebonker, "Objects/Enemies/Spikebonker/KosinskiPlusM Art/Spikebonker.kospm"
+                incfile.ba     GHZ_8x8_KosPM, "Levels/GHZ/Tiles/Primary.kospm"	
+		
