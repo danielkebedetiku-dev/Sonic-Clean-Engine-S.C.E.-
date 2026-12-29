@@ -10,4 +10,7 @@ PalPointers:										; palette address, RAM address
 
 		; levels
 		palptr Pal_DEZ, 1							; 2 - DEZ
-		palptr Pal_WaterDEZ, 1							; 3 - Water DEZ
+		palptr Pal_WaterDEZ, 1							; 3 - Water 		
+		
+		palptr Pal_GHZ, 1
+		palptr Pal_WaterGHZ, 1
