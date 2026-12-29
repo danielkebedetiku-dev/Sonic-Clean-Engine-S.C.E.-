@@ -105,3 +105,29 @@ PLC_Animals_DEZ1: plrlistheader
 		plreq $580, ArtKosPlusM_BlueFlicky					; blue flicky animal
 		plreq $592, ArtKosPlusM_Chicken						; chicken animal
 		plrlistend								; end marker
+; ===========================================================================
+; Pattern load cues - Green Hill Zone (GHZ1, GHZ2, GHZ3)
+; ===========================================================================
+
+PLC_GHZ1_Primary: plrlistheader
+		plrlistend
+
+PLC_GHZ1_Secondary: plrlistheader
+		plrlistend
+
+PLC_GHZ2_Primary: plrlistheader
+		plrlistend
+
+PLC_GHZ2_Secondary: plrlistheader
+		plrlistend
+
+PLC_GHZ3_Primary: plrlistheader
+		plrlistend
+
+PLC_GHZ3_Secondary: plrlistheader
+		plrlistend
+
+PLC_Animals_GHZ1: plrlistheader
+		plreq $580, ArtKosPlusM_Flicky
+		plreq $592, ArtKosPlusM_Chicken
+		plrlistend
