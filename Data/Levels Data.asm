@@ -52,7 +52,7 @@ LevelLoadPointer:
 		incfile.ba	DEZ2_Layout_Unc, "Levels/DEZ/Layout/2.unc"
 		incfile.ba	DEZ3_Layout_Unc, "Levels/DEZ/Layout/3.unc"
 		incfile.ba	DEZ4_Layout_Unc, "Levels/DEZ/Layout/4.unc"
-
+		incfile.ba	GHZ_Layout_BG_Unc,"Levels/GHZ/Layout/Primary Background.unc"
 ; ===========================================================================
 ; Level objects data
 ; ===========================================================================
@@ -66,7 +66,10 @@ LevelLoadPointer:
 		incfile.boa	DEZ2_Objects_Unc, "Levels/DEZ/Object Pos/2.unc"
 		incfile.boa	DEZ3_Objects_Unc, "Levels/DEZ/Object Pos/3.unc"
 		incfile.boa	DEZ4_Objects_Unc, "Levels/DEZ/Object Pos/4.unc"
-
+		incfile.boa	GHZ1_Objects_Unc, "Levels/GHZ/Object Pos/Act 1.unc"
+		incfile.boa	GHZ2_Objects_Unc, "Levels/GHZ/Object Pos/Act 2.unc"
+		incfile.boa	GHZ3_Objects_Unc, "Levels/GHZ/Object Pos/Act 3.unc"
+		incfile.boa	GHZ3_Objects_Unc, "Levels/GHZ/Object Pos/Act 3.unc"
 ; ===========================================================================
 ; Level rings data
 ; ===========================================================================
@@ -80,3 +83,7 @@ LevelLoadPointer:
 		incfile.bra	DEZ2_Rings_Unc, "Levels/DEZ/Ring Pos/2.unc"
 		incfile.bra	DEZ3_Rings_Unc, "Levels/DEZ/Ring Pos/3.unc"
 		incfile.bra	DEZ4_Rings_Unc, "Levels/DEZ/Ring Pos/4.unc"
+		incfile.bra	GHZ1_Rings_Unc, "Levels/GHZ/Ring Pos/Act 1.unc"
+		incfile.bra	GHZ2_Rings_Unc, "Levels/GHZ/Ring Pos/Act 2.unc"
+		incfile.bra	GHZ3_Rings_Unc, "Levels/GHZ/Ring Pos/Act 3.unc"
+		incfile.bra	GHZ3_Rings_Unc, "Levels/GHZ/Ring Pos/Act 3.unc"
