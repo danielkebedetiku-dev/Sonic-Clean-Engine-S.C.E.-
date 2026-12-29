@@ -29,3 +29,5 @@
 		incfile.ba	ArtUnc_AniDEZ__4, "Levels/DEZ/Tiles/Animated/Uncompressed Art/4.unc"
 		incfile.ba	ArtUnc_AniDEZ__5, "Levels/DEZ/Tiles/Animated/Uncompressed Art/5.unc"
 		incfile.ba	ArtUnc_AniDEZ__6, "Levels/DEZ/Tiles/Animated/Uncompressed Art/6.unc"
+		incfile.ba	GHZ_16x16_Unc, "Levels/GHZ/Blocks/Primary.unc"
+		incfile.ba	GHZ_Solid_Unc, "Levels/GHZ/Collision/Primary.unc"
