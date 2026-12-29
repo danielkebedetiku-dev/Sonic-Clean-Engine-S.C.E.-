@@ -22,8 +22,9 @@
 ;		Attribute	| Filename	| Folder
 
 		incfile.bea	Pal_DEZ, "Levels/DEZ/Palettes/Death Egg Zone.pal"
-		incfile.bea	Pal_WaterDEZ, "Levels/DEZ/Palettes/Water Death Egg Zone.pal"
-
+		incfile.bea	Pal_WaterDEZ, "Levels/DEZ/Palettes/Water Death Egg 		
+		incfile.bea	Pal_GHZ, "Levels/GHZ/Palettes/Green Hill Zone.pal"
+		incfile.bea	Pal_WaterGHZ, "Levels/GHZ/Palettes/Water Green Hill Zone.pal"
 ; ===========================================================================
 ; Animated palette Level screen data
 ; ===========================================================================
