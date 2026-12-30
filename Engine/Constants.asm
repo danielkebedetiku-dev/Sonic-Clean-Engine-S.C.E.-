@@ -122,7 +122,7 @@ PLCKosPlusM_Queues =					32				; maximum kosinski plus module queues (affects RA
 
 TitleCardName_ZONE =					"ZONE"
 TitleCardName_DEZ =					"DEATH EGG"
-
+TitleCardName_GHZ =			                "GREEN HILL"
 ; ---------------------------------------------------------------------------
 ; Game mode routines
 ; ---------------------------------------------------------------------------
